@@ -1,4 +1,4 @@
-![](https://toaster.chaincoin.org/img/white_400x100.png)
+![](https://toaster.chaincoin.org/img/white_400x10.png)
 # Chaincoin | Welcome to the Future
 
 ### What is Chaincoin? 
