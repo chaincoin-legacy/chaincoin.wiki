@@ -104,10 +104,10 @@ The easiest way is by using a FTP client like Filezilla https://filezilla-projec
 
 19. How to fix "Invalid masternodeprivkey. Please see documenation."?
 * 1. log on remote server
-* 2. cd /path/to/chaincoin/repo
+* 2. cd /path/to/cloned/chaincoin/repo
 * 3. cd src
 * 4. rm base58.cpp
 * 5. wget https://raw.githubusercontent.com/brakmic/chaincoin/c485682f505820df8680868cd9ba641709bf4df7/src/base58.cpp
 * 6. cd ..
-* 7. make
-* 8. make install
+* 7. sudo make
+* 8. sudo make install
