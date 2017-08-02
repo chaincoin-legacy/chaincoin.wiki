@@ -103,11 +103,5 @@ It is best to backup your wallet.dat before you send the coins to your wallet. I
 The easiest way is by using a FTP client like Filezilla https://filezilla-project.org/download.php?show_all=1 . To connect to your server type in your server IP address and port 22 and then navigate to .chaincoin folder and download wallet.dat file.
 
 19. How to fix "Invalid masternodeprivkey. Please see documenation."?
-* 1. log on remote server
-* 2. cd /path/to/cloned/chaincoin/repo
-* 3. cd src
-* 4. rm base58.cpp
-* 5. wget https://raw.githubusercontent.com/brakmic/chaincoin/c485682f505820df8680868cd9ba641709bf4df7/src/base58.cpp
-* 6. cd ..
-* 7. sudo make
-* 8. sudo make install
+
+Please make sure you have pulled the latest code from the github repository, this has been fixed.
