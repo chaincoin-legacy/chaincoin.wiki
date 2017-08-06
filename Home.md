@@ -47,6 +47,7 @@ To create a master node, one must send 1,000 CHC to a wallet which is then used 
 ### RETURN ON INVESTMENT
 You can find out the ROI of a Chaincoin master node at http://www.chaincoin.org/chaincoin-roi/
 
+
 This third party [ROI Dashboard](https://chc.masternodes.pro/) has been graciously provided for community use.
 
 ## Tutorials and Guides
@@ -55,9 +56,10 @@ This third party [ROI Dashboard](https://chc.masternodes.pro/) has been gracious
 
 _Additional official tutorials and guides are being produced, but in the meantime you can check out the following links provided by the community! If your guide or tutorial is not listed here, contact one of our team members in the #support channel of the [Chaincoin slack](https://chainteam.herokuapp.com/) to get your link posted._
 
-## Community
 [Launching a ChainCoin masternode- made easy](https://medium.com/@Crypto_Wizard/launching-a-chaincoin-masternode-made-easy-92fa2f41c195)  
 [How to host a Chaincoin Masternode on windows.](https://steemit.com/chaincoin/@jeffblogs/how-to-host-a-chaincoin-masternode-on-windows)  
+
+## Community
 
 ### Twitter
 https://twitter.com/chaincointeam
