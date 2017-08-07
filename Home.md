@@ -31,14 +31,11 @@ Any feature, whether it be an enhancement or major addition, incorporated into t
 * P2P Port 11994
 
 ## Block Explorers
-### Official
-_coming soon_
-### Community
 http://104.238.153.140:3001  
 https://minkiz.co/acme/chc
 
 ## Master Nodes
-### Node vs. Master Node
+### Node vs. _Master_ Node
 Every Chaincoin wallet on the network is called a “[node](https://bitcoin.org/en/full-node#what-is-a-full-node)”. These nodes relay transaction information between each other, which is what makes Chaincoin transactions so speedy! A master node has additional responsibilities, such as performing the [anonymization](https://www.google.com/search?q=anonymization&oq=anonymization) of coins which is known as “[mixing](https://bitcointalk.org/index.php?topic=1512124.0)”. These “mixed” coins become completely anonymous, and allow Chaincoin transactions to be conducted in complete privacy.
 
 ### Additional Information 
@@ -47,17 +44,18 @@ To create a master node, one must send 1,000 CHC to a wallet which is then used 
 ### RETURN ON INVESTMENT
 You can find out the ROI of a Chaincoin master node at http://www.chaincoin.org/chaincoin-roi/
 
-
 This third party [ROI Dashboard](https://chc.masternodes.pro/) has been graciously provided for community use.
 
 ## Tutorials and Guides
 [Creating a Masternode on a Ubuntu VPS (YouTube)](https://www.youtube.com/playlist?list=PLB706gToRVKVEp4NmyOA2PzDkQhkQvaiM)  
 [Setting up a Chaincoin Masternode (PDF)](https://toaster.chaincoin.org/docs/Setting%20up%20a%20Chaincoin%20Masternode%20-%20draft%20v.04.pdf)
-
-_Additional official tutorials and guides are being produced, but in the meantime you can check out the following links provided by the community! If your guide or tutorial is not listed here, contact one of our team members in the #support channel of the [Chaincoin slack](https://chainteam.herokuapp.com/) to get your link posted._
-
+[How to Convert Your Existing Master Node(s) from a Remote Wallet to a Local Controller Wallet](https://toaster.chaincoin.org/docs/convert_masternode_to_controller.pdf)
+[Chaincoin Masternodes Recap, Remote-Controller Setup](https://www.youtube.com/watch?v=W2i311gQiEI)
 [Launching a ChainCoin masternode- made easy](https://medium.com/@Crypto_Wizard/launching-a-chaincoin-masternode-made-easy-92fa2f41c195)  
-[How to host a Chaincoin Masternode on windows.](https://steemit.com/chaincoin/@jeffblogs/how-to-host-a-chaincoin-masternode-on-windows)  
+[How to host a Chaincoin Masternode on windows.](https://steemit.com/chaincoin/@jeffblogs/how-to-host-a-chaincoin-masternode-on-windows)
+
+_If your guide or tutorial is not listed here, contact one of our team members in the #support channel of the [Chaincoin slack](https://chainteam.herokuapp.com/) to get your link posted._
+
 
 ## Community
 
