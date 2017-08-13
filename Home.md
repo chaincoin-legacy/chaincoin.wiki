@@ -31,7 +31,7 @@ Any feature, whether it be an enhancement or major addition, incorporated into t
 * P2P Port 11994
 
 ## Block Explorers
-http://104.238.153.140:3001 (or http://chaincoin.info)
+http://104.238.153.140:3001 (or http://chaincoin.info)   
 https://minkiz.co/acme/chc
 
 ## Master Nodes
