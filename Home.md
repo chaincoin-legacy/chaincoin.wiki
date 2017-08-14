@@ -56,6 +56,8 @@ This third party [ROI Dashboard](https://chc.masternodes.pro/) has been gracious
 [How to host a Chaincoin Masternode on windows. (Website)](https://steemit.com/chaincoin/@jeffblogs/how-to-host-a-chaincoin-masternode-on-windows)   
 [ChainCoin MasterNode Setup Guide](https://steemit.com/chaincoin/@usncrypto/chaincoin-masternode-setup-guide)   
 
+[Scripts for installing and updating Chaincoin easily](https://github.com/chaoabunga/chc-scripts)   
+
 _If your guide or tutorial is not listed here, contact one of our team members in the #support channel of the [Chaincoin slack](https://chainteam.herokuapp.com/) to get your link posted._
 
 
