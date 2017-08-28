@@ -1,20 +1,15 @@
+Welcome to the **Chaincoin Wiki**, where you can learn all about Chaincoin!   
 ![](https://toaster.chaincoin.org/img/white_400x10.png)   
-Welcome to the **Chaincoin Wiki**, where you can read all about Chaincoin!
+[![ChainCoin - The Future is Coming](https://toaster.chaincoin.org/img/wiki/chaincoin_video_promo.png)](https://toaster.chaincoin.org/mov/ChainCoin_The_Future_Is_Coming.mp4 "ChainCoin - The Future is Coming")
 ### What is Chaincoin? 
-Chaincoin (established in 2014) is a [digital currency](https://en.wikipedia.org/wiki/Digital_currency) offering freedom from centralized banking and monitored financial transactions. It was the first digital currency launched with eleven (11) hashing algorithms chained, one on top of the other with intentions of freedom from centralized banking and creating a strong society to support the movement into cryptocurrency.
+Chaincoin (established in 2014) is a [digital currency](https://en.wikipedia.org/wiki/Digital_currency) offering freedom from centralized banking and monitored financial transactions. It was the first digital currency launched with eleven (11) hashing algorithms chained, one on top of the other with intentions of freedom from centralized banking and creating a strong society to support the movement into cryptocurrency.   
 ## Table of Contents
 - [Overview](https://github.com/chaincoin/chaincoin/wiki/Overview)
 - [Technical Details](https://github.com/chaincoin/chaincoin/wiki/Technical-Details)
 - [Master Nodes](https://github.com/chaincoin/chaincoin/wiki/Master-Nodes)
 - [Tutorials and Guides](https://github.com/chaincoin/chaincoin/wiki/Tutorials-&-Guides)
-
 ## Community
-
-### Twitter
-https://twitter.com/chaincointeam
-### Slack
-https://chainteam.herokuapp.com/
-### Telegram
-https://t.me/chaincoin
-### Bitcoin Talk
-https://bitcointalk.org/index.php?topic=422149.0
+- [Twitter](https://twitter.com/chaincointeam)
+- [Slack](https://chainteam.herokuapp.com/)
+- [Telegram](https://t.me/chaincoin)
+- [Bitcoin Talk](https://bitcointalk.org/index.php?topic=422149.0)
