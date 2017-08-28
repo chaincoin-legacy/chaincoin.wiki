@@ -47,7 +47,7 @@ You can find out the ROI of a Chaincoin master node at http://www.chaincoin.org/
 This third party [ROI Dashboard](https://chc.masternodes.pro/) has been graciously provided for community use.
 
 ## [Tutorials and Guides](https://github.com/chaincoin/chaincoin/wiki/Tutorials-&-Guides)
-
+See the [Tutorials and Guides](https://github.com/chaincoin/chaincoin/wiki/Tutorials-&-Guides) page.
 
 ## Community
 
