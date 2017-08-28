@@ -11,5 +11,5 @@
 
 ## Block Explorers
 http://104.238.153.140:3001 (or http://chaincoin.info)   
-https://minkiz.co/acme/chc
+https://minkiz.co/acme/chc   
 https://explorer.chaincoin.org (experimental!)
