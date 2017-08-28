@@ -1,3 +1,4 @@
+## Chaincoin | Welcome to the Future
 Welcome to the **Chaincoin Wiki**, where you can learn all about Chaincoin!   
 ![](https://toaster.chaincoin.org/img/white_400x10.png)   
 [![ChainCoin - The Future is Coming](https://toaster.chaincoin.org/img/wiki/chaincoin_video_promo.png)](https://toaster.chaincoin.org/mov/ChainCoin_The_Future_Is_Coming.mp4 "ChainCoin - The Future is Coming")
