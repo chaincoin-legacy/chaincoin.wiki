@@ -1,0 +1,15 @@
+## Coin Specifications
+* No pre-mine
+* CPU/GPU mining
+* 11 hashing algorithms chained
+* 16 new coins per block (currently 8 per block)
+* Reward halves every 700,800 blocks (2 years)
+* Block time: 90 seconds
+* Total coins: About 23,000,000
+* 25% of reward goes to master nodes
+* P2P Port 11994
+
+## Block Explorers
+http://104.238.153.140:3001 (or http://chaincoin.info)   
+https://minkiz.co/acme/chc
+https://explorer.chaincoin.org (experimental!)
