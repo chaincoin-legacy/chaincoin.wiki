@@ -63,11 +63,12 @@ Please make sure you have pulled the latest code from the github repository, thi
 ## 20. I can't seem to compile the code, what is wrong??
 Many things could be wrong, you need to find the specific error and correct that. If you are following a guide and you encounter an error then you need to stop and correct the error before continuing otherwise the process will not complete.   
 
-Here are 4 very simple commands which will install all the necessary dependencies to compile the non-gui wallet on Ubuntu:   
+Here are 5 very simple commands which will install all the necessary dependencies to compile the non-gui wallet on Ubuntu:   
 `sudo add-apt-repository ppa:bitcoin/bitcoin`   
 `sudo apt-get update`   
-`sudo apt-get install build-essential libtool autotools-dev autoconf automake libssl-dev libboost-all-dev`   
-`sudo apt-get install libminiupnpc-dev libdb4.8-dev libdb4.8++-dev pkg-config libevent-dev`   
+`sudo apt-get install build-essential libtool autotools-dev autoconf automake`   
+`sudo apt-get install pkg-config libssl-dev libdb4.8-dev libdb4.8++-dev `   
+`sudo apt-get install libevent-dev libboost-all-dev libminiupnpc-dev`   
 After that, assuming you have cloned the repository and are in the correct folder you need to run the following 4 commands which must all complete without errors:   
 `./autogen.sh`   
 `./configure --without-gui --disable-tests`   
