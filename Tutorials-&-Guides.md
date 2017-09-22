@@ -1,7 +1,6 @@
 ## Tutorials and Guides
 [HOW TO SET UP YOUR CHC WALLET & HOW TO BUY YOUR FIRST CHC (PDF)](https://www.chaincoin.org/chaincoin-tutorials/)   
 
-[Creating a Masternode on a Ubuntu VPS (YouTube)](https://www.youtube.com/playlist?list=PLB706gToRVKVEp4NmyOA2PzDkQhkQvaiM)  
 [Setting up a Chaincoin Masternode (PDF)](https://toaster.chaincoin.org/docs/Setting%20up%20a%20Chaincoin%20Masternode%20-%20draft%20v.04.pdf)  
 [How to Convert Your Existing Master Node(s) from a Remote Wallet to a Local Controller Wallet (PDF)](https://toaster.chaincoin.org/docs/convert_masternode_to_controller.pdf)   
 [Chaincoin Masternode Remote Controller Setup (YouTube)](https://www.youtube.com/watch?v=KSWfXdmb48c)   
