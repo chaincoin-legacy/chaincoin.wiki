@@ -6,7 +6,7 @@
 * Reward halves every 700,800 blocks (2 years)
 * Block time: 90 seconds
 * Total coins: About 23,000,000
-* 25% of reward goes to master nodes
+* 35% of reward goes to master nodes
 * P2P Port 11994
 
 ## Block Explorers
