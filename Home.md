@@ -9,6 +9,7 @@ Chaincoin (established in 2014) is a [digital currency](https://en.wikipedia.org
 - [Technical Details](https://github.com/chaincoin/chaincoin/wiki/Technical-Details)
 - [Master Nodes](https://github.com/chaincoin/chaincoin/wiki/Master-Nodes)
 - [Tutorials and Guides](https://github.com/chaincoin/chaincoin/wiki/Tutorials-&-Guides)
+- [Scripts and Utilities](https://github.com/chaincoin/chaincoin/wiki/Scripts-and-Utilities)
 - [Frequently Asked Questions](https://github.com/chaincoin/chaincoin/wiki/Frequently-Asked-Questions-(FAQ))
 ## Community
 - [Twitter](https://twitter.com/chaincointeam)
