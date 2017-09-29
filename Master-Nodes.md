@@ -13,3 +13,6 @@ https://chc.masternodes.pro/
 
 ### Tutorials and Guides
 For instructions on how to setup a Master Node, see the [Tutorials and Guides](https://github.com/chaincoin/chaincoin/wiki/Tutorials-&-Guides) page.
+
+### Scripts and Utilities
+For scripts and utilities to make launching and monitoring a Master Node easier, see the [Scripts and Utilities](https://github.com/chaincoin/chaincoin/wiki/Scripts-and-Utilities) page.
