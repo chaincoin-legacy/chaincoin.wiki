@@ -1,9 +1,9 @@
 ## Coin Specifications
 * No pre-mine
 * CPU/GPU mining
-* 11 hashing algorithms chained
+* 11 hashing algorithms chained (C11 algo)
 * 16 new coins per block (currently 8 per block)
-* Reward halves every 700,800 blocks (2 years)
+* Reward halves every 700,800 blocks (2 years - next halving at block 1,401,600)
 * Block time: 90 seconds
 * Total coins: About 23,000,000
 * 35% of reward goes to master nodes
