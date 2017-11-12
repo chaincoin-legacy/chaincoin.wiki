@@ -1,7 +1,7 @@
 ## Chaincoin | Welcome to the Future
 Welcome to the **Chaincoin Wiki**, where you can learn all about Chaincoin!   
 ![](https://toaster.chaincoin.org/img/white_400x10.png)   
-[![ChainCoin - The Future is Coming](https://toaster.chaincoin.org/img/wiki/chaincoin_video_promo.png)](https://toaster.chaincoin.org/mov/ChainCoin_The_Future_Is_Coming.mp4 "ChainCoin - The Future is Coming")
+[![ChainCoin - The Future is Coming](https://toaster.chaincoin.org/img/wiki/chaincoin_badge-244.png)](https://toaster.chaincoin.org/mov/ChainCoin_The_Future_Is_Coming.mp4 "ChainCoin - The Future is Coming")
 ### What is Chaincoin? 
 Chaincoin (established in 2014) is a [digital currency](https://en.wikipedia.org/wiki/Digital_currency) offering freedom from centralized banking and monitored financial transactions. It was the first digital currency launched with eleven (11) hashing algorithms chained, one on top of the other with intentions of freedom from centralized banking and creating a strong society to support the movement into cryptocurrency.   
 ## Table of Contents
