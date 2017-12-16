@@ -63,17 +63,17 @@ Assurez vous d'avoir récupéré le code le plus récent depuis GitHub, car ce b
 ## 20. Je n'arrive pas à compiler le code, comment cela se fait ?
 Beaucoup de chose peuvent être en erreur. Vous aurez besoin de trouver l'erreur spécifique et de la corriger. Si vous suivez un guide et que vous recontrez une erreur, vous devrez corriger l'erreur avant de continuer, sans quoi le procédé ne sera pas complet.
 
-Voici 5 commandes très simple qui installeront les dépendances nécessaires pour compiler le wallet sans interface graphique (en ligne de commande) sur Ubuntu:   
-`sudo add-apt-repository ppa:bitcoin/bitcoin`
-`sudo apt-get update`
-`sudo apt-get install build-essential libtool autotools-dev autoconf automake`
-`sudo apt-get install pkg-config libssl-dev libdb4.8-dev libdb4.8++-dev`
-`sudo apt-get install libevent-dev libboost-all-dev libminiupnpc-dev`
+Voici 5 commandes très simple qui installeront les dépendances nécessaires pour compiler le wallet sans interface graphique (en ligne de commande) sur Ubuntu :   
+- `sudo add-apt-repository ppa:bitcoin/bitcoin`
+- `sudo apt-get update`
+- `sudo apt-get install build-essential libtool autotools-dev autoconf automake`
+- `sudo apt-get install pkg-config libssl-dev libdb4.8-dev libdb4.8++-dev`
+- `sudo apt-get install libevent-dev libboost-all-dev libminiupnpc-dev`
 Après cela, en admettant que vous avez cloné le repository, et êtes dans le bon dossier, vous aurez besoin de passer les 4 commandes suivantes, qui devront toutes se compléter sans erreurs.
-`./autogen.sh`
-`./configure --without-gui --disable-tests`
-`make`
-`sudo make install`
+- `./autogen.sh`
+- `./configure --without-gui --disable-tests`
+- `make`
+- `sudo make install`
 
 ----------
 _Traduit de l'anglais par KeekLaH. Si vous souhaitez m'en remercier :_
