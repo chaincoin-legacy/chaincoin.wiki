@@ -1,6 +1,6 @@
+_[Version Française](https://github.com/chaincoin/chaincoin/wiki/Accueil)_
 ## Chaincoin | Welcome to the Future
 Welcome to the **Chaincoin Wiki**, where you can learn all about Chaincoin!   
-_Pour une version Française de ce Wiki, rendez-vous [sur ce lien](https://github.com/chaincoin/chaincoin/wiki/Accueil)_
 ![](https://toaster.chaincoin.org/img/white_400x10.png)   
 [![ChainCoin - The Future is Coming](https://toaster.chaincoin.org/img/wiki/chaincoin_badge-244.png)](https://toaster.chaincoin.org/mov/ChainCoin_The_Future_Is_Coming.mp4 "ChainCoin - The Future is Coming")
 ### What is Chaincoin? 
