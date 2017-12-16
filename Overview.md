@@ -1,4 +1,5 @@
 ## Our Vision
+_[French version here](https://github.com/chaincoin/chaincoin/wiki/Sommaire)_
 [![Chaincoin on YouTube](https://toaster.chaincoin.org/img/wiki/youtube.png)](http://www.youtube.com/watch?v=uOMycJzoAEc "ChainCoin - The future of money")
 
 ### No more middleman
