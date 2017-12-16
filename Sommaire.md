@@ -13,7 +13,8 @@ N'importe quelle fonctionnalité, qu'elle soit une amélioration ou une addition
 * Récompenses : Si vous possédez des Chaincoins, ils vous rapportent plus de Chaincoins. Si vous investissez dans le Chaincoin, et que vous faites partie de son écosystème, vous serez récompensé pour votre contribution.
 * Communauté : Le Chaincoin supporte pleinement sa communauté et comprend bien que sa communauté fait sa force.
 
-Traduit de l'anglais par KeekLaH. Si vous souhaitez m'en remercier :
+
+_Traduit de l'anglais par KeekLaH. Si vous souhaitez m'en remercier :
 - BTC: 1Fw5Fit3JyNUKMMEwh7EWLb9R9hfW1waxg
 - CHC: CcfY7gFnbHGSomV49VyFKYtVXMYCV1cQn4
-- NEO: AQjpvMsp27Zz4qQzhgbVAkc4yATPgZLHww
+- NEO: AQjpvMsp27Zz4qQzhgbVAkc4yATPgZLHww_
