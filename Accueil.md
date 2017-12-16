@@ -17,7 +17,7 @@ Le Chaincoin (fondé en 2014) est une [crypto-monnaie](https://fr.wikipedia.org/
 - [Twitter](https://twitter.com/chaincointeam)
 - [Bitcoin Talk](https://bitcointalk.org/index.php?topic=422149.0)
 
-
+----------
 _Traduit de l'anglais par KeekLaH. Si vous souhaitez m'en remercier :_
 - _BTC: 1Fw5Fit3JyNUKMMEwh7EWLb9R9hfW1waxg_
 - _CHC: CcfY7gFnbHGSomV49VyFKYtVXMYCV1cQn4_
