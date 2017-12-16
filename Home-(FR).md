@@ -1,0 +1,18 @@
+## Chaincoin | Bienvenue dans le futur.
+Bienvenue sur le **Chaincoin Wiki**, où vous pouvez tout apprendre sur le Chaincoin!   
+![](https://toaster.chaincoin.org/img/white_400x10.png)   
+[![ChainCoin - The Future is Coming](https://toaster.chaincoin.org/img/wiki/chaincoin_badge-244.png)](https://toaster.chaincoin.org/mov/ChainCoin_The_Future_Is_Coming.mp4 "ChainCoin - The Future is Coming")
+### Qu'est-ce que le Chaincoin ?
+Le Chaincoin (fondé en 2014) est une [crypto-monnaie](https://fr.wikipedia.org/wiki/Crypto-monnaie) libérée du système bancaire centralisé, ainsi que des contraintes des transactions financières. Il a été la première crypto-monnaie utilisant un enchaînement de 11 algorithmes de hashing, les uns au dessus des autres, dans l'optique de se libérer du système bancaire centralisé, et de créer une entité forte pour supporter le mouvement des crypto-monnaies.
+## Table des matières
+- [Sommaire](https://github.com/chaincoin/chaincoin/wiki/Overview)
+- [Spécifications Techniques](https://github.com/chaincoin/chaincoin/wiki/Technical-Details)
+- [Master Nodes](https://github.com/chaincoin/chaincoin/wiki/Master-Nodes)
+- [Guides et Tutoriaux](https://github.com/chaincoin/chaincoin/wiki/Tutorials-&-Guides)
+- [Scripts et Utilitaires](https://github.com/chaincoin/chaincoin/wiki/Scripts-and-Utilities)
+- [F.A.Q.](https://github.com/chaincoin/chaincoin/wiki/Frequently-Asked-Questions-(FAQ))
+## Communauté
+- [Discord](https://discord.gg/NabdcJ7)
+- [Slack](https://slack.chaincoin.org/)
+- [Twitter](https://twitter.com/chaincointeam)
+- [Bitcoin Talk](https://bitcointalk.org/index.php?topic=422149.0)
