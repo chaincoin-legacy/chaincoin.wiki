@@ -1,5 +1,5 @@
 ## Chaincoin | Bienvenue dans le futur.
-Bienvenue sur le **Chaincoin Wiki**, où vous pouvez tout apprendre sur le Chaincoin!   
+Bienvenue sur le **Chaincoin Wiki**, où vous pouvez tout apprendre sur le Chaincoin !   
 ![](https://toaster.chaincoin.org/img/white_400x10.png)   
 [![ChainCoin - The Future is Coming](https://toaster.chaincoin.org/img/wiki/chaincoin_badge-244.png)](https://toaster.chaincoin.org/mov/ChainCoin_The_Future_Is_Coming.mp4 "ChainCoin - The Future is Coming")
 ### Qu'est-ce que le Chaincoin ?
