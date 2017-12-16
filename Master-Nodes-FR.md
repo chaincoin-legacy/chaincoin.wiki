@@ -16,3 +16,9 @@ Pour des instructions sur comment mettre en place un masternode, rendez-vous sur
 
 ### Scripts et Utilitaires
 Les scripts et utilitaires pour rendre le lancement et la surveillance d'un masternode plus faciles, rendez-vous sur la page [Scripts et Utilitaires](https://github.com/chaincoin/chaincoin/wiki/Scripts-and-Utilities).
+
+
+_Traduit de l'anglais par KeekLaH. Si vous souhaitez m'en remercier :_
+- _BTC: 1Fw5Fit3JyNUKMMEwh7EWLb9R9hfW1waxg_
+- _CHC: CcfY7gFnbHGSomV49VyFKYtVXMYCV1cQn4_
+- _NEO: AQjpvMsp27Zz4qQzhgbVAkc4yATPgZLHww_
