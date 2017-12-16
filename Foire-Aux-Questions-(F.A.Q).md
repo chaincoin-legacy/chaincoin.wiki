@@ -13,10 +13,10 @@ Nous travaillons avec des membres de l'équipe et des développeurs, afin de cr�
 ## 5. De combien de Chaincoin ai-je besoin pour lancer un masternode ?
 Pour lancer un masternode, vous aurez besoin d'avoir exactement 1000 Chaincoin (CHC). Ces Chaincoins doivent être transférés en une seule transaction. N'envoyez pas 2 x 500 Chaincoins, car cela ne fonctionnera pas.
 
-## 6. Qu'est-ce que `POS_ERROR` quand je vérifie l'IP de mon masternode ? Que dois-je faire ?
+## 6. Qu'est-ce que "POS_ERROR" quand je vérifie l'IP de mon masternode ? Que dois-je faire ?
 `POS_ERROR` — Arrêtez le service masternode. Effacez `mncache.dat`. Relancez le service masternode. Dévérrouillez le node depuis le wallet, puis reverrouillez-le. - sliff2000
 
-## 7. J'obtiens une erreur `"You must set masternode=1 in the configuration file"`.
+## 7. J'obtiens une erreur "You must set masternode=1 in the configuration file"".
 Cette erreur se produit quand vous ne réglez pas "masternode=1" dans le fichier `chaincoin.conf`, ou bien que vous placez `chaincoin.conf` dans le mauvais répertoire. La plupart des problèmes sont causés par des oublis. (point) devant chaincoin quand vous suivez le guide masternode. Dans les systèmes UNIX, `.chaincoin` et `chaincoin` sont deux répertoires différents. Pour vérifier le contenu de chaincoin.conf file, tapez `nano ~/.chaincoin/chaincoin.conf` et ajoutez les lignes manquantes pour résoudre le problème.
 
 ## 8. Comment vérifier si mon masternode fonctionne ?   
@@ -41,14 +41,14 @@ Sur Mac : `~/Library/Application Support/Chaincoin`
 ## 13. Comment éditer le fichier "chaincoin.conf" sur un VPS Ubuntu ?
 Tapez `nano ~/.chaincoin/chaincoin.conf`.
 
-## 14. J'ai envoyé mes Chaincoins depuis Cryptopia vers mon VPS. Cryptopia dit que le transfert est complet, mais j'ai toujours "0 CHC" quand je vérifie le solde avec `chaincoind getinfo`. Mes Chaincoins sont-ils perdus ? 
+## 14. J'ai envoyé mes Chaincoins depuis Cryptopia vers mon VPS. Cryptopia dit que le transfert est complet, mais j'ai toujours "0 CHC" quand je vérifie le solde avec "chaincoind getinfo". Mes Chaincoins sont-ils perdus ? 
 Vos Chaincoins ne sont pas perdus. Pour voir le solde sur le VPS, le wallet qui s'y trouve doit se synchroniser avec le réseau. Une fois ce procédé terminé, vous verrez vos fonds. Pour voir si la transaction est passée dans la blochain, copiez-collez votre adresse de réception dans Blochain Explorer (http://104.238.153.140:3001/). Cela vous montrera le solde de cette adresse.
 
 ## 15. Mon wallet ne synchronise pas, j'ai 0 connections depuis des heures. Y a-t'il une solution ?
 Vous pouvez résoudre ce problème en ajoutant directement des nodes dans chaincoin.conf, sous la ligne `listen=1`. Il vous faudra ensuite redémarrer le client.
 Les listes de nodes peuvent être affichées en tapant `chaincoin-cli masternode list`, puis en les ajoutant si elles sont activées. Alternativement, vous pouvez trouver des nodes sur Block Explorer (http://104.238.153.140:3001/network), mais gardez à l'esprit que certains peuvent être des ordinateurs personnels et donc hors ligne par moment. Si vous êtes vraiment paresseux, copiez quelques nodes de la liste (elle est crée aléatoirement en copiant-collant 40 noeuds de la réponse à `masternodelist` du 16/07/2017)
 
-## 16. Mon node ne répond plus aux commandes. Quand je tape `chaincoind getinfo`, rien ne se passe, et je ne peux plus l'éteindre avec `chaincoind stop`.
+## 16. Mon node ne répond plus aux commandes. Quand je tape "chaincoind getinfo", rien ne se passe, et je ne peux plus l'éteindre avec "chaincoind stop".
 Vous allez devoir tuer le processus et redémarrer le serveur.
 
 ## 17. Quand dois-je faire une sauvegarde de mon wallet ?
@@ -57,22 +57,22 @@ Il est toujours préférable de sauvegarder votre wallet.dat avant d'envoyer les
 ## 18. Comment sauvegarder wallet.dat ?
 La façon la plus simple est d'utiliser un logiciel comme Filezilla (https://filezilla-project.org/download.php). Pour vous connecter à votre serveur, tapez son adresse IP et le port 22, allez dans le dossier .chaincoin, et téléchargez "wallet.dat".
 
-## 19. Comment résoudre l'erreur `Invalid masternodeprivkey. Please see documentation.` ?
+## 19. Comment résoudre l'erreur "Invalid masternodeprivkey. Please see documentation." ?
 Assurez vous d'avoir récupéré le code le plus récent depuis GitHub, car ce bug a été résolu.
 
 ## 20. Je n'arrive pas à compiler le code, comment cela se fait ?
 Beaucoup de chose peuvent être en erreur. Vous aurez besoin de trouver l'erreur spécifique et de la corriger. Si vous suivez un guide et que vous recontrez une erreur, vous devrez corriger l'erreur avant de continuer, sans quoi le procédé ne sera pas complet.
 
 Voici 5 commandes très simple qui installeront les dépendances nécessaires pour compiler le wallet sans interface graphique (en ligne de commande) sur Ubuntu:   
-sudo add-apt-repository ppa:bitcoin/bitcoin
-sudo apt-get update
-sudo apt-get install build-essential libtool autotools-dev autoconf automake
-sudo apt-get install pkg-config libssl-dev libdb4.8-dev libdb4.8++-dev
-sudo apt-get install libevent-dev libboost-all-dev libminiupnpc-dev
+`sudo add-apt-repository ppa:bitcoin/bitcoin`
+`sudo apt-get update`
+`sudo apt-get install build-essential libtool autotools-dev autoconf automake`
+`sudo apt-get install pkg-config libssl-dev libdb4.8-dev libdb4.8++-dev`
+`sudo apt-get install libevent-dev libboost-all-dev libminiupnpc-dev`
 Après cela, en admettant que vous avez cloné le repository, et êtes dans le bon dossier, vous aurez besoin de passer les 4 commandes suivantes, qui devront toutes se compléter sans erreurs.
-./autogen.sh
-./configure --without-gui --disable-tests
-make
+`./autogen.sh`
+`./configure --without-gui --disable-tests`
+`make`
 `sudo make install`
 
 ----------
