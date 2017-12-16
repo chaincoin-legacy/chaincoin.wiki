@@ -74,3 +74,9 @@ Après cela, en admettant que vous avez cloné le repository, et êtes dans le b
 ./configure --without-gui --disable-tests
 make
 `sudo make install`
+
+
+_Traduit de l'anglais par KeekLaH. Si vous souhaitez m'en remercier :_
+- _BTC: 1Fw5Fit3JyNUKMMEwh7EWLb9R9hfW1waxg_
+- _CHC: CcfY7gFnbHGSomV49VyFKYtVXMYCV1cQn4_
+- _NEO: AQjpvMsp27Zz4qQzhgbVAkc4yATPgZLHww_
