@@ -2,7 +2,7 @@
 [![Chaincoin sur YouTube](https://toaster.chaincoin.org/img/wiki/youtube.png)](http://www.youtube.com/watch?v=uOMycJzoAEc "ChainCoin - La monnaie du futur")
 
 ### Plus d'intermédiaire.
-Même si le réseau blockchain est décentralisé, beaucoup de services qui permettent son usage dans le monde réel sont encore centralisés. Cela lui fait perdre l'aspect fondamental du pourquoi le réseau blockchain est utilisé. Avec le Projet X-Chain, nous avons pour ambition de créer un écosystème réellement décentralisé en "enchaînant" plusieurs blockchain, ainsi qu'en fournissant un Exchange décentralisé intégré au porte-monnaie. L'usage de cette technologie permet création de plusieurs applications qui auraient pour but d'améliorer et d'assister la communauté Chaincoin.
+Même si le réseau blockchain est décentralisé, beaucoup de services qui permettent son usage dans le monde réel sont encore centralisés. Cela lui fait perdre l'aspect fondamental du pourquoi le réseau blockchain est utilisé. Avec le Projet X-Chain, nous avons pour ambition de créer un écosystème réellement décentralisé en "enchaînant" plusieurs blockchain, ainsi qu'en fournissant un Exchange décentralisé intégré au porte-monnaie. L'usage de cette technologie permet la création de plusieurs applications qui auraient pour but d'améliorer et d'assister la communauté Chaincoin.
 
 ## Objectifs principaux
 N'importe quelle fonctionnalité, qu'elle soit une amélioration ou une addition majeure à l'écosystème Chaincoin, se doit d'adhérer à un (ou plus) de ses objectifs de base. Ceci afin que le Chaincoin reste fidèle à son objectif initial d'offrir des solutions viables dans le monde réel.
