@@ -1,3 +1,4 @@
+_[French version here](https://github.com/chaincoin/chaincoin/wiki/Sp%C3%A9cifications-Techniques)_
 ## Coin Specifications
 * No pre-mine
 * CPU/GPU mining
