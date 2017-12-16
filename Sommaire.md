@@ -14,7 +14,7 @@ N'importe quelle fonctionnalité, qu'elle soit une amélioration ou une addition
 * Communauté : Le Chaincoin supporte pleinement sa communauté et comprend bien que sa communauté fait sa force.
 
 
-_Traduit de l'anglais par KeekLaH. Si vous souhaitez m'en remercier :
-- BTC: 1Fw5Fit3JyNUKMMEwh7EWLb9R9hfW1waxg
-- CHC: CcfY7gFnbHGSomV49VyFKYtVXMYCV1cQn4
-- NEO: AQjpvMsp27Zz4qQzhgbVAkc4yATPgZLHww_
+_Traduit de l'anglais par KeekLaH. Si vous souhaitez m'en remercier :_
+- _BTC: 1Fw5Fit3JyNUKMMEwh7EWLb9R9hfW1waxg_
+- _CHC: CcfY7gFnbHGSomV49VyFKYtVXMYCV1cQn4_
+- _NEO: AQjpvMsp27Zz4qQzhgbVAkc4yATPgZLHww_
