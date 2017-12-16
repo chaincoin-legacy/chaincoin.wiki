@@ -14,7 +14,7 @@ http://104.238.153.140:3001 (ou http://chaincoin.info)
 https://minkiz.co/acme/chc   
 https://explorer.chaincoin.org (expérimental !)
 
-
+----------
 _Traduit de l'anglais par KeekLaH. Si vous souhaitez m'en remercier :_
 - _BTC: 1Fw5Fit3JyNUKMMEwh7EWLb9R9hfW1waxg_
 - _CHC: CcfY7gFnbHGSomV49VyFKYtVXMYCV1cQn4_
